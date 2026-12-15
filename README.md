@@ -22,6 +22,8 @@
 
 - 电气工程基础：[电工基Notion笔记](https://ricki-office.notion.site/3f0332be06548134a6aee73a6c4e0954)
 
+- 电力系统分析（上）：[电分上Notion笔记](https://app.notion.com/p/ricki-office/41a332be065481d8b7f2f133bccc120c)
+
 ### 课程教材
 
 | 课程 | 开设学期 | 教材及版本 | 主编 | 出版社 |
