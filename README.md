@@ -24,6 +24,8 @@
 
 - 电力系统分析（上）：[电分上Notion笔记](https://app.notion.com/p/ricki-office/41a332be065481d8b7f2f133bccc120c)
 
+- 电机学（下）：[电机学下册Notion笔记](https://app.notion.com/p/ricki-office/3f1332be0654811285d0f79a1c24b63e)
+
 ### 课程教材
 
 | 课程 | 开设学期 | 教材及版本 | 主编 | 出版社 |
